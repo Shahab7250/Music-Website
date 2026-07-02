@@ -1,3 +1,5 @@
+![Bajao banner](assets/banner.png)
+
 # Bajao — Music Streaming Web App
 
 A full-stack music streaming platform where users can discover, upload, and organize music. Artists can upload tracks and albums; listeners can stream, like, and build playlists. Backed by the Jamendo API for additional track discovery.

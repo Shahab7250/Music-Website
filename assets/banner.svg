@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0714"/>
+      <stop offset="55%" stop-color="#160a2b"/>
+      <stop offset="100%" stop-color="#1d0e3d"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 120) scale(420)">
+      <stop offset="0%" stop-color="#863bff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#863bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 560) scale(380)">
+      <stop offset="0%" stop-color="#47bfff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#47bfff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a875ff"/>
+      <stop offset="100%" stop-color="#7e14ff"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ede6ff"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a875ff"/>
+      <stop offset="100%" stop-color="#47bfff"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glowPurple)"/>
+  <rect width="1280" height="640" fill="url(#glowBlue)"/>
+
+  <circle cx="1040" cy="120" r="220" fill="#863bff" opacity="0.12" filter="url(#soft)"/>
+  <circle cx="150" cy="540" r="180" fill="#47bfff" opacity="0.10" filter="url(#soft)"/>
+
+  <!-- vinyl record -->
+  <g transform="translate(970 330)" opacity="0.9">
+    <circle r="190" fill="#12081f" stroke="#3a2260" stroke-width="2"/>
+    <circle r="150" fill="none" stroke="#2a1748" stroke-width="1.5"/>
+    <circle r="120" fill="none" stroke="#2a1748" stroke-width="1.5"/>
+    <circle r="90" fill="none" stroke="#2a1748" stroke-width="1.5"/>
+    <circle r="60" fill="url(#bolt)"/>
+    <circle r="10" fill="#0b0714"/>
+  </g>
+
+  <!-- bolt logo mark -->
+  <g transform="translate(96 92) scale(2.6)">
+    <path fill="url(#bolt)" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z"/>
+  </g>
+
+  <text x="96" y="290" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" fill="url(#titleGrad)" letter-spacing="2">Bajao</text>
+  <text x="100" y="336" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#c9b8ff" letter-spacing="1">MUSIC STREAMING PLATFORM</text>
+
+  <text x="100" y="400" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#a190c9">Discover · Upload · Stream · Build Playlists</text>
+
+  <!-- waveform -->
+  <g transform="translate(100 470)">
+    <rect x="0"   y="18" width="10" height="24" rx="4" fill="url(#barGrad)"/>
+    <rect x="18"  y="4"  width="10" height="52" rx="4" fill="url(#barGrad)"/>
+    <rect x="36"  y="26" width="10" height="10" rx="4" fill="url(#barGrad)"/>
+    <rect x="54"  y="0"  width="10" height="60" rx="4" fill="url(#barGrad)"/>
+    <rect x="72"  y="14" width="10" height="32" rx="4" fill="url(#barGrad)"/>
+    <rect x="90"  y="22" width="10" height="18" rx="4" fill="url(#barGrad)"/>
+    <rect x="108" y="8"  width="10" height="46" rx="4" fill="url(#barGrad)"/>
+    <rect x="126" y="20" width="10" height="22" rx="4" fill="url(#barGrad)"/>
+    <rect x="144" y="2"  width="10" height="56" rx="4" fill="url(#barGrad)"/>
+    <rect x="162" y="16" width="10" height="28" rx="4" fill="url(#barGrad)"/>
+    <rect x="180" y="24" width="10" height="14" rx="4" fill="url(#barGrad)"/>
+    <rect x="198" y="10" width="10" height="42" rx="4" fill="url(#barGrad)"/>
+  </g>
+
+  <g transform="translate(100 560)" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#8a7ab0">
+    <text>React · Node.js · Express · MongoDB · JWT</text>
+  </g>
+</svg>
